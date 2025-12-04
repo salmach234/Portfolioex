@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Your Name</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">SC</div>
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        <nav class="nav" id="navMenu">
+            <a href="#home">Home</a>
+            <a href="#projects">Projects</a>
+            <a href="#services">Services</a>
+            <a href="#testimonials">Testimonials</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Creative Developer & Designer</h1>
+            <p class="hero-subtitle">
+                I craft meaningful brands and intuitive digital experiences that stand out. 
+                From strategy to execution, I deliver solutions that make an impact.
+            </p>
+            <button class="cta-button" onclick="scrollToSection('contact')">Let's Talk</button>
+        </div>
+        <div class="hero-image">
+            <img src="img/png2223.png" alt="Portfolio Hero">
+        </div>
+    </section>
+
+    <div class="stats-section">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <div class="stat-number" data-target="50">0</div>
+                <div class="stat-label">Projects Completed</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="35">0</div>
+                <div class="stat-label">Happy Clients</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="8">0</div>
+                <div class="stat-label">Years Experience</div>
+            </div>
+        </div>
+    </div>
+
+    <section class="about-section" id="projects">
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-subtitle">
+            A selection of my recent work showcasing design thinking, technical expertise, 
+            and attention to detail across various industries.
+        </p>
+
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-image">
+                   
+                </div>
+                <div class="project-content">
+                    <div class="project-number">01</div>
+                    <h3 class="project-title">E-Commerce Platform</h3>
+                    <p class="project-description">
+                        A modern e-commerce solution with seamless user experience, 
+                        integrated payment systems, and real-time inventory management.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">React</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">MongoDB</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+                
+                </div>
+                <div class="project-content">
+                    <div class="project-number">02</div>
+                    <h3 class="project-title">Brand Identity Design</h3>
+                    <p class="project-description">
+                        Complete brand identity package including logo design, brand guidelines, 
+                        and marketing collateral for a tech startup.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">Branding</span>
+                        <span class="tag">Illustrator</span>
+                        <span class="tag">Figma</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+           
+                </div>
+                <div class="project-content">
+                    <div class="project-number">03</div>
+                    <h3 class="project-title">Mobile Banking App</h3>
+                    <p class="project-description">
+                        Intuitive mobile banking application with biometric security, 
+                        instant transfers, and comprehensive financial analytics.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">Flutter</span>
+                        <span class="tag">Firebase</span>
+                        <span class="tag">UI/UX</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+
+                </div>
+                <div class="project-content">
+                    <div class="project-number">04</div>
+                    <h3 class="project-title">SaaS Dashboard</h3>
+                    <p class="project-description">
+                        Comprehensive dashboard for SaaS platform with data visualization, 
+                        team collaboration tools, and real-time analytics.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">Vue.js</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">PostgreSQL</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services-section" id="services">
+        <h2 class="section-title">What I Do</h2>
+        <p class="section-subtitle">
+            I provide tailored design services that help brands stand out and create 
+            meaningful connections with their audiences.
+        </p>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-number">01</div>
+                <h3 class="service-title">Brand Identity & Strategy</h3>
+                <p class="service-description">
+                    Build your brand with cohesive identity systems that resonate with your 
+                    target audience and reflect your values.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-number">02</div>
+                <h3 class="service-title">UI/UX Design & Development</h3>
+                <p class="service-description">
+                    Create intuitive digital experiences that delight users and drive 
+                    engagement through thoughtful design.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-number">03</div>
+                <h3 class="service-title">Web & Mobile Development</h3>
+                <p class="service-description">
+                    Develop robust, scalable applications using modern technologies and 
+                    best practices for optimal performance.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials-section" id="testimonials">
+        <div class="testimonials-container">
+            <h2 class="section-title">Client Testimonials</h2>
+            <p class="section-subtitle">
+                Don't just take my word for it. Here's what clients have to say about 
+                working with me.
+            </p>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        "Exceptional work! The attention to detail and creative approach 
+                        exceeded our expectations. Our new website has significantly improved 
+                        user engagement."
+                    </p>
+                    <div class="testimonial-author">Sarah Johnson</div>
+                    <div class="testimonial-role">CEO, TechStart Inc.</div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        "Professional, responsive, and incredibly talented. They transformed 
+                        our brand identity and delivered a product that perfectly captured 
+                        our vision."
+                    </p>
+                    <div class="testimonial-author">Michael Chen</div>
+                    <div class="testimonial-role">Founder, Creative Studio</div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        "Working together was a seamless experience. Great communication, 
+                        timely delivery, and a final product that drives real business results."
+                    </p>
+                    <div class="testimonial-author">Emily Rodriguez</div>
+                    <div class="testimonial-role">Marketing Director, GlobalCorp</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section" id="contact">
+        <h2>Let's Create Something Exceptional</h2>
+        <p>Ready to bring your vision to life? Let's collaborate on your next project.</p>
+        <button class="cta-button">Get In Touch</button>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div>
+                <div class="footer-brand">SC</div>
+                <p class="footer-description">
+                    Creative developer & designer crafting meaningful digital experiences 
+                    that stand out and deliver results.
+                </p>
+            </div>
+            <div>
+                <div class="footer-title">Quick Links</div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#services">Services</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+            <div>
+                <div class="footer-title">Services</div>
+                <div class="footer-links">
+                    <a href="#">Branding</a>
+                    <a href="#">UI/UX Design</a>
+                    <a href="#">Development</a>
+                    <a href="#">Consulting</a>
+                </div>
+            </div>
+            <div>
+                <div class="footer-title">Connect</div>
+                <div class="footer-links">
+                    <a href="#">LinkedIn</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Dribbble</a>
+                    <a href="#">GitHub</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2024 YourName. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
